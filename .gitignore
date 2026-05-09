@@ -1,0 +1,91 @@
+# ==============================================================================
+# GLOBAL PROJECT IGNORES
+# ==============================================================================
+
+# System files
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+
+# Common logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# ==============================================================================
+# FRONTEND
+# ==============================================================================
+
+frontend/node_modules
+frontend/dist
+frontend/dist-ssr
+frontend/*.local
+
+# ==============================================================================
+# BACKEND
+# ==============================================================================
+
+# dependencies
+backend/node_modules
+backend/.pnp
+backend/.pnp.js
+
+# testing
+backend/coverage
+
+# next.js
+backend/.next/
+backend/out/
+
+# production
+backend/build
+
+# misc
+backend/*.pem
+
+# local env files
+backend/.env
+backend/.env.local
+backend/.env.development.local
+backend/.env.test.local
+backend/.env.production.local
+
+# vercel
+backend/.vercel
+
+# other
+backend/**/*.trace
+backend/**/*.zip
+backend/**/*.tar.gz
+backend/**/*.tgz
+backend/**/*.log
+backend/package-lock.json
+backend/**/*.bun
+
+# ==============================================================================
+# CORE & CONFIG
+# ==============================================================================
+# Python / Core
+core/__pycache__/
+core/*.py[cod]
+core/*$py.class
+core/env_ai/
+core/.venv/
+core/venv/
+core/.pytest_cache/
+
+# General Config
+config/*.local
+config/.env*
